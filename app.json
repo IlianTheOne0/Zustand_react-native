@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Zustand_react-native",
-    "slug": "Zustand_react-native",
+    "name": "Intro3_react-native",
+    "slug": "Intro3_react-native",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
