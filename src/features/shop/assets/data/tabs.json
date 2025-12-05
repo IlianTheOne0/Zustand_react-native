@@ -1,0 +1,8 @@
+{
+	"tabs":
+	[
+		{ "id": "menu", "title": "Menu" },
+		{ "id": "cart", "title": "Cart" },
+		{ "id": "whishlist", "title": "Whishlist" }
+	]
+}

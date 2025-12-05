@@ -7,12 +7,10 @@ Css.create
 		{
 			width: '100%',
 			height: '100%',
-
-			justifyContent: 'center',
-			alignItems: 'center',
 			
-			backgroundColor: '#000',
-		},
-
+			paddingTop: 50,
+			
+			backgroundColor: '#f5f5f5',
+		}
 	}
 );

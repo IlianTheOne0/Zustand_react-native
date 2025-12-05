@@ -1,0 +1,1 @@
+export { default as ShopLayout } from "./components/Layout";
